@@ -1,0 +1,6 @@
+HTTP/2 200 OK
+Content-Type: text/html
+Set-Cookie: session_id=abc123secretvalue; Path=/
+Set-Cookie: prefs=dark-mode; Path=/; Max-Age=63072000
+Set-Cookie: tracker=xyz789; Domain=.example.com; Path=/; SameSite=None
+Set-Cookie: __Host-id=id4567; Path=/app

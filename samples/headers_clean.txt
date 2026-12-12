@@ -1,0 +1,4 @@
+HTTP/2 200 OK
+Content-Type: text/html
+Set-Cookie: __Host-session=abc123secretvalue; Path=/; Secure; HttpOnly; SameSite=Lax
+Set-Cookie: prefs=dark-mode; Path=/; Secure; SameSite=Lax; Max-Age=2592000
